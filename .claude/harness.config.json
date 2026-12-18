@@ -49,7 +49,7 @@
           "node",
           "scripts/artifacts-check.mjs"
         ],
-        "why": "specs live in doctiling-web; a plan loose in this public token package splits the record in two"
+        "why": "specs live in doctiling-workspace (specs/brand/); a plan loose in this public token package splits the record in two"
       },
       {
         "name": "typecheck",
@@ -290,7 +290,7 @@
           "\\b(feature|módulo|modulo) nuev[oa]\\b",
           "\\bspec \\d{3}\\b"
         ],
-        "message": "Feature-sized request → specs live in doctiling-web (web/specs/NNN-*). Here only token values change, mirrored from web globals.css (P3)."
+        "message": "Feature-sized request → specs live in doctiling-workspace (specs/<project>/NNN-*). Here only token values change, mirrored from studio globals.css (P3)."
       },
       {
         "route": "cicd",
@@ -706,7 +706,7 @@
     {
       "pattern": "#[0-9a-fA-F]{6}\\b",
       "appliesTo": "^src/(?!tokens\\.ts$)",
-      "reason": "the palette lives in `src/tokens.ts` (mirrored from web globals.css, P3); a hex literal anywhere else in src/ is a second palette consumers never see.",
+      "reason": "the palette lives in `src/tokens.ts` (mirrored from studio globals.css, P3); a hex literal anywhere else in src/ is a second palette consumers never see.",
       "see": "src/tokens.ts"
     }
   ]
