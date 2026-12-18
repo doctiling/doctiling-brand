@@ -1,6 +1,6 @@
 # Constitution — doctiling-brand
 
-**Version 2.0.0** · Principles of the design-token package shared by doctiling-web and doctiling-mobile.
+**Version 2.0.0** · Principles of the design-token package shared by doctiling-studio and doctiling-mobile.
 Every principle states its strength: **BLOCKING** names the command that fails; otherwise it is
 **REVIEW** (judged by the `reviewer` subagent and the human). Amendments bump the version, in their own
 commit.
@@ -19,11 +19,11 @@ hook (`.claude/hooks/gate-stop.mjs`), and `.github/workflows/ci.yml` on every pu
 
 An assertion is never adjusted to make a test pass; a wrong test is fixed in its own commit.
 
-## P3 — Values come from the web · BLOCKING in doctiling-web
+## P3 — Values come from the web · BLOCKING in doctiling-studio
 
-The hex values mirror the HSL vars of doctiling-web `src/app/globals.css`; a color is never invented here.
+The hex values mirror the HSL vars of doctiling-studio `src/app/globals.css`; a color is never invented here.
 
-*Mechanism:* `tests/lib/brand-tokens.test.ts` in doctiling-web (fails when the pinned tokens drift
+*Mechanism:* `tests/lib/brand-tokens.test.ts` in doctiling-studio (fails when the pinned tokens drift
 from `globals.css`). Here: REVIEW.
 
 ## P4 — Leaf package: zero dependencies, raw TS · BLOCKING (shape) / REVIEW (deps)

@@ -1,7 +1,7 @@
 # CLAUDE.md — doctiling-brand
 
 Leaf package of design tokens. Zero runtime dependencies, no build step, raw TS (`main: src/index.ts`).
-- Values mirror `globals.css` of doctiling-web; never invent a color here first.
+- Values mirror `globals.css` of doctiling-studio; never invent a color here first.
 - Gate (BLOCKING): `npm run gate` (`node scripts/gate.mjs`; signals in `.claude/harness.config.json` →
   `gate.signals`). Every change ships as a new tag; consumers pin tags.
 - Agent harness: [raalzate/agent-harness](https://github.com/raalzate/agent-harness) — this repo's harness

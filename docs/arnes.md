@@ -18,7 +18,7 @@ and CI (`.github/workflows/ci.yml`, also on `v*` tags) run the same line. Signal
 | harness self-test | `node scripts/harness-selftest.mjs` | a hook that no longer bites, a guard that bites innocent work, a config key pointing at nothing |
 | docs link-check | `node scripts/docs-linkcheck.mjs` | a doc pointer to a file that does not exist |
 | convention lint | `node scripts/repo-lint.mjs` | the rules of this repo no compiler sees (`--rules` lists them) |
-| artifacts in place | `node scripts/artifacts-check.mjs` | a spec or plan loose here (specs live in doctiling-web) |
+| artifacts in place | `node scripts/artifacts-check.mjs` | a spec or plan loose here (specs live in doctiling-workspace specs/) |
 | typecheck | `npm run typecheck` | type errors (vitest never type-checks) |
 | tests (palette shape) | `npm test` | same keys in light/dark, every token a 6-digit hex |
 | code index (codegraph) | `codegraph status` | a stale index; **omitted** until `codegraph init` |
@@ -61,5 +61,5 @@ node scripts/repo-lint.mjs --rules
 ## What no machine verifies
 
 - P3 (values mirror web `globals.css`) and P6 (consumers pin tags) are enforced in the consumers
-  (doctiling-web, doctiling-mobile), not here; this repo cannot see them.
+  (doctiling-studio, doctiling-mobile), not here; this repo cannot see them.
 - Zero runtime dependencies and no build step (P4) is REVIEW.
